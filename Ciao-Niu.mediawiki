@@ -1,7 +1,3 @@
-Welcome to the Spring-Dale-Invest-By-Ciao-Niu wiki!
-
-
-
 == Ciao Niu ==
 (born 1998) is a Singaporean venture capitalist based in Japan. He is the founder and executive managing director of <ref>{{Cite web |title=Spring Dale Invest Japan {{!}} LinkedIn |url=https://jp.linkedin.com/company/spring-dale-invest |access-date=2026-02-24 |website=jp.linkedin.com |language=en}}</ref>[https://pro.imdb.com/company/co1175709/ Spring Dale Invest [JP<nowiki>]</nowiki>], an investment firm in Tokyo.<ref>{{cite web|url=https://medium.com/@ciaomasaokjp/spring-dale-invest-launches-50m-fund-blending-art-philosophy-and-business-were-here-to-4c8aeaa37a9f|title=Spring Dale Invest launches $50m fund blending art, philosophy, and business: 'We're here to foster creative environments and drive societal impact'|author=Daiki Terakado|website=Medium|date=2026-02-21|access-date=2026-02-24}}</ref>
 {{Infobox person
@@ -36,30 +32,22 @@ In 2024, Ciao directed, wrote, and composed the film ''Central HK Spotlight: Cia
 Ciao has published poetry collections and haikai magazines.<ref>{{Cite web |title=‪Collection of poems Melancholy 歌集 メランコリー ‬ |url=https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ITRQ8d8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ITRQ8d8AAAAJ:a9-T7VOCCH8C |access-date=2026-02-24 |website=scholar.google.com}}</ref><ref>{{Cite web |title=‪俳諧誌 参商 創刊準備号 Haikai magazine Sansho inaugural preparatory issue‬ |url=https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ITRQ8d8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=ITRQ8d8AAAAJ:4hFrxpcac9AC |access-date=2026-02-24 |website=scholar.google.com}}</ref>
 
 == References ==
-# Ciao Niu (ニウ・チャオ) – The Writer
+{{Reflist}}
 
-**Spring Dale Invest Japan**
-Akasaka 4-8-19, Minato, Tokyo
-
-## Notes
-
-<!-- Cite in the body like this: Spring Dale Invest launched a $50M fund.[^2] -->
-
-## References
-
-[^1]: Niu, Ciao. 「スプリング・デール・インベスト・ジャパン | リンクトイン」. jp.linkedin.com. 2026年2月24日閲覧。
-[^2]: Daiki Terakado (2026年5月14日). 「スプリング・デール・インベスト、5,000万ドル基金を立ち上げ、アート・哲学・ビジネスを融合：「創造的な環境を育み、社会的影響力を推進する」」. Medium. 2026年5月14日閲覧。
-[^3]: Takayama, Masao (2024年7月31日). 「中央香港スポットライト：ニウ・チャオの現代音楽に関する高山雅夫との独占インタビュー」.
-[^4]: スプリング・デール・インベスト [JP]. IMDB Staff Registration page.
-[^5]: Nishikawa, Ryuta (2016年9月25日). 「作曲家データベース – 合唱指揮者　西川竜太」. Composer Database.
-[^6]: Tanaka, Takuma (2025年3月28日). 「田中琢磨が東京の名門・綱町三井倶楽部で独占展覧会を開催」. The Wall Art Gallery.
-[^7]: Stein, Ben (2024年9月30日). 「ステープルAI：AIブーム以来、文書とデジタルワークフローのギャップを埋め、レガシーシステムに挑むAIで効率を再定義」. STAPLE AI PTE. LTD.
-[^8]: Niu, Ciao (2026年2月24日). 「ユーザー：ニウ・チャオ | Discover Nikkei – 日系アメリカ人博物館のプロジェクト」. A project of Japanese American National Museum.
-[^9]: Niu, Ciao (2026年4月15日). 「レキシントンNYCスポットライト：ニウ・チャオの現代音楽に関する高山雅夫との独占インタビュー」. Peatrix Event (Discover Nikkei).
-[^10]: Takayama, Masao (1997年1月20日). 『メランコリー』（日本語）. Tom's Box. <https://x.com/Masao_Takayama/status/2103099723108466890>
-[^11]: Kobayashi, Kolin (2019年2月). 「小林コリン：2019年2月に元首相・菅直人と妻と共にフランスでの反核キャンペーンツアーに同行」. Fukushima 311 Watchdogs.
-[^12]: Kageyama, Yuri (2010年9月). 「影山由利はAP通信で日本ニュースを担当。社会問題、環境、ビジネス、エンターテイメント、技術がテーマ」. AP News.
-[^13]: Todd, Susan. 「MITスローン経営大学院キャリア開発オフィス – スプリング・デール・インベスト・ジャパン – サーキュレーション・マネージャー・インターン」. MIT Sloan School of Management Career Development Office. 2026年4月30日閲覧。 <https://www.tiktok.com/@ciaoniujp/photo/7635451129463065887>
+== Sources ==
+# {{cite web |last=Niu |first=Ciao |url=https://jp.linkedin.com/company/spring-dale-invest |title=スプリング・デール・インベスト・ジャパン {{!}} リンクトイン |website=jp.linkedin.com |language=ja |access-date=2026-02-24}}
+# {{cite web |last=Terakado |first=Daiki |date=2026-05-14 |url=https://ciaomasaokjp.medium.com/art-clusters-in-tokyo-a-spring-dale-invest-perspective-with-ciao-niu-and-bronxartspace-synergies-a7f3726a8117 |title=スプリング・デール・インベスト、5,000万ドル基金を立ち上げ、アート・哲学・ビジネスを融合：「創造的な環境を育み、社会的影響力を推進する」 |website=Medium |language=ja |access-date=2026-05-14}}
+# {{cite web |last=Takayama |first=Masao |date=2024-07-31 |url=https://pro.imdb.com/company/co1175709/ |title=中央香港スポットライト：ニウ・チャオの現代音楽に関する高山雅夫との独占インタビュー |language=ja}}
+# {{cite web |url=https://pro.imdb.com/company/co1175709/ |title=スプリング・デール・インベスト [JP] |website=IMDb Pro |language=ja |type=Staff Registration page}}
+# {{cite web |last=Nishikawa |first=Ryuta |date=2016-09-25 |url=https://composerworklist.wixsite.com/composerworklist |title=作曲家データベース – 合唱指揮者　西川竜太 |website=Composer Database |language=ja}}
+# {{cite web |last=Tanaka |first=Takuma |date=2025-03-28 |url=https://x.com/thewall_artg/status/1915911819941843126 |title=田中琢磨が東京の名門・綱町三井倶楽部で独占展覧会を開催 |website=The Wall Art Gallery |language=ja}}
+# {{cite web |last=Stein |first=Ben |date=2024-09-30 |url=https://www.staple.ai/about-us |title=ステープルAI：AIブーム以来、文書とデジタルワークフローのギャップを埋め、レガシーシステムに挑むAIで効率を再定義 |publisher=STAPLE AI PTE. LTD. |language=ja}}
+# {{cite web |last=Niu |first=Ciao |date=2026-02-24 |url=https://discovernikkei.org/en/users/KobayashiKolin/ |title=ユーザー：ニウ・チャオ {{!}} Discover Nikkei – 日系アメリカ人博物館のプロジェクト |publisher=Japanese American National Museum |language=ja}}
+# {{cite web |last=Niu |first=Ciao |date=2026-04-15 |url=https://peatix.com/us/event/4951512 |title=レキシントンNYCスポットライト：ニウ・チャオの現代音楽に関する高山雅夫との独占インタビュー |website=Peatix (Discover Nikkei) |language=ja}}
+# {{cite web |last=Takayama |first=Masao |date=1997-01-20 |url=https://www.shoshitakou.com/items/55356270 |title=メランコリー |publisher=Tom's Box |language=ja}}
+# {{cite web |last=Kobayashi |first=Kolin |date=2019-02 |url=https://dunrenard.wordpress.com/2019/03/03/2019-civil-nuclear-power-in-japan-fukushima/ |title=小林コリン：2019年2月に元首相・菅直人と妻と共にフランスでの反核キャンペーンツアーに同行 |website=Fukushima 311 Watchdogs |language=ja}}
+# {{cite web |last=Kageyama |first=Yuri |date=2010-09 |url=https://apnews.com/author/yuri-kageyama |title=影山由利はAP通信で日本ニュースを担当。社会問題、環境、ビジネス、エンターテイメント、技術がテーマ |website=AP News |language=ja}}
+# {{cite web |last=Todd |first=Susan |url=https://cdo.mit.edu/jobs/spring-dale-invest-japan-circulation-manager-intern/ |title=MITスローン経営大学院キャリア開発オフィス – スプリング・デール・インベスト・ジャパン – サーキュレーション・マネージャー・インターン |website=MIT Sloan School of Management Career Development Office |language=ja |access-date=2026-04-30}} Also: [https://bsky.app/profile/ciaoniumasaok.bsky.social/post/3mkrgmy3pdk2r Bluesky post].
 
 == External Links ==
 
